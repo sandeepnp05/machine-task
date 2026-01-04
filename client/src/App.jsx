@@ -195,7 +195,7 @@ function App() {
             Next
           </button>
           <select
-            value={meta.limit}
+            value={query.limit}
             onChange={(e) => setQuery((prev) => ({ ...prev, limit: Number(e.target.value), page: 1 }))}
             disabled={loading}
           >
